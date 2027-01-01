@@ -1,0 +1,31 @@
+name: Bug report / 问题反馈
+description: Report something that does not work as expected / 报告不符合预期的行为
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / 发生了什么？
+      description: What did you run, what did you expect, and what happened instead?
+      placeholder: clip-stitch stitch a.mp4 b.mp4 -o out.mp4
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal sample / 最小复现样本
+      description: >-
+        The clip-stitch probe output for each input clip, and the full
+        command you ran. Please do not upload copyrighted footage or
+        personal information.
+        请贴每段输入的 probe 输出和完整命令，不要上传受版权保护的片段或个人信息。
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / 版本
+      description: Output of `clip-stitch --version` and your Python version.
+      placeholder: clip-stitch 0.1.0, Python 3.12
+    validations:
+      required: true
